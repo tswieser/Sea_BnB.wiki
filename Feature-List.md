@@ -13,11 +13,6 @@
 <br>
 <br>
 
-## 2. Hosting on Heroku
-
-<br>
-<br>
-
 ## 3. Dock Listings 
 * Logged in users can post Docks that they have available for rent and set a price 
 
